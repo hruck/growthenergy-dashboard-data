@@ -1,55 +1,55 @@
 Partner,Volume (Liters),Volume (Gallons),Value (thousand $),Flag,Gallons Display,Liters Display,Value Display,Share Display
-Canada,2569488577,678786936,1529337,https://public.flourish.studio/country-flags/svg/ca.svg,678.8 MG,2.57 billion L,$1.53 billion,37.1%
-European Union (27),1599166868,422455110,1023526,https://public.flourish.studio/country-flags/svg/eu.svg,422.5 MG,1.60 billion L,$1.02 billion,23.1%
-United Kingdom,378477854,99983252,228305,https://public.flourish.studio/country-flags/svg/gb.svg,100.0 MG,378.5 million L,$228.3 million,5.5%
-Colombia,376125341,99361784,281594,https://public.flourish.studio/country-flags/svg/co.svg,99.4 MG,376.1 million L,$281.6 million,5.4%
-South Korea,296420417,78305974,172954,https://public.flourish.studio/country-flags/svg/kr.svg,78.3 MG,296.4 million L,$173.0 million,4.3%
-Brazil,273635192,72286756,137408,https://public.flourish.studio/country-flags/svg/br.svg,72.3 MG,273.6 million L,$137.4 million,4.0%
-India,267098266,70559883,154297,https://public.flourish.studio/country-flags/svg/in.svg,70.6 MG,267.1 million L,$154.3 million,3.9%
-Philippines,251702621,66492785,139426,https://public.flourish.studio/country-flags/svg/ph.svg,66.5 MG,251.7 million L,$139.4 million,3.6%
-Vietnam,247713680,65439018,134902,https://public.flourish.studio/country-flags/svg/vn.svg,65.4 MG,247.7 million L,$134.9 million,3.6%
-Mexico,206369431,54517025,130161,https://public.flourish.studio/country-flags/svg/mx.svg,54.5 MG,206.4 million L,$130.2 million,3.0%
-Peru,166663946,44027948,93998,https://public.flourish.studio/country-flags/svg/pe.svg,44.0 MG,166.7 million L,$94.0 million,2.4%
-Jamaica,97363903,25720817,72094,https://public.flourish.studio/country-flags/svg/jm.svg,25.7 MG,97.4 million L,$72.1 million,1.4%
-Nigeria,73225512,19344130,35539,https://public.flourish.studio/country-flags/svg/ng.svg,19.3 MG,73.2 million L,$35.5 million,1.1%
-Guatemala,47660818,12590654,27272,https://public.flourish.studio/country-flags/svg/gt.svg,12.6 MG,47.7 million L,$27.3 million,0.7%
-Japan,12944541,3419585,12365,https://public.flourish.studio/country-flags/svg/jp.svg,3.4 MG,12.9 million L,$12.4 million,0.2%
+Canada,2920462083,771504309,1759566,https://public.flourish.studio/country-flags/svg/ca.svg,771.5 MG,2.92 billion L,$1.76 billion,38.2%
+European Union (27),1766410046,466636075,1132469,https://public.flourish.studio/country-flags/svg/eu.svg,466.6 MG,1.77 billion L,$1.13 billion,23.1%
+Colombia,425350997,112365824,316925,https://public.flourish.studio/country-flags/svg/co.svg,112.4 MG,425.4 million L,$316.9 million,5.6%
+United Kingdom,394897198,104320783,239620,https://public.flourish.studio/country-flags/svg/gb.svg,104.3 MG,394.9 million L,$239.6 million,5.2%
+South Korea,316731830,83671681,185195,https://public.flourish.studio/country-flags/svg/kr.svg,83.7 MG,316.7 million L,$185.2 million,4.1%
+Philippines,282021764,74502253,158359,https://public.flourish.studio/country-flags/svg/ph.svg,74.5 MG,282.0 million L,$158.4 million,3.7%
+Brazil,273697463,72303206,137473,https://public.flourish.studio/country-flags/svg/br.svg,72.3 MG,273.7 million L,$137.5 million,3.6%
+India,273291228,72195890,157745,https://public.flourish.studio/country-flags/svg/in.svg,72.2 MG,273.3 million L,$157.7 million,3.6%
+Vietnam,247713680,65439018,134902,https://public.flourish.studio/country-flags/svg/vn.svg,65.4 MG,247.7 million L,$134.9 million,3.2%
+Mexico,234194641,61867667,147054,https://public.flourish.studio/country-flags/svg/mx.svg,61.9 MG,234.2 million L,$147.1 million,3.1%
+Peru,207831281,54903205,118111,https://public.flourish.studio/country-flags/svg/pe.svg,54.9 MG,207.8 million L,$118.1 million,2.7%
+Jamaica,102155475,26986616,75329,https://public.flourish.studio/country-flags/svg/jm.svg,27.0 MG,102.2 million L,$75.3 million,1.3%
+Nigeria,73225512,19344130,35539,https://public.flourish.studio/country-flags/svg/ng.svg,19.3 MG,73.2 million L,$35.5 million,1.0%
+Guatemala,50841758,13430969,29449,https://public.flourish.studio/country-flags/svg/gt.svg,13.4 MG,50.8 million L,$29.4 million,0.7%
+Japan,12944803,3419654,12373,https://public.flourish.studio/country-flags/svg/jp.svg,3.4 MG,12.9 million L,$12.4 million,0.2%
 Egypt,12677410,3349017,6588,https://public.flourish.studio/country-flags/svg/eg.svg,3.3 MG,12.7 million L,$6.6 million,0.2%
-Switzerland,11430602,3019645,7276,https://public.flourish.studio/country-flags/svg/ch.svg,3.0 MG,11.4 million L,$7.3 million,0.2%
-Panama,11236246,2968302,5457,https://public.flourish.studio/country-flags/svg/pa.svg,3.0 MG,11.2 million L,$5.5 million,0.2%
-Turkey,10037368,2651592,5214,https://public.flourish.studio/country-flags/svg/tr.svg,2.7 MG,10.0 million L,$5.2 million,0.1%
+Turkey,12566486,3319714,6676,https://public.flourish.studio/country-flags/svg/tr.svg,3.3 MG,12.6 million L,$6.7 million,0.2%
+Switzerland,12302000,3249844,7825,https://public.flourish.studio/country-flags/svg/ch.svg,3.2 MG,12.3 million L,$7.8 million,0.2%
+Panama,11248879,2971639,5470,https://public.flourish.studio/country-flags/svg/pa.svg,3.0 MG,11.2 million L,$5.5 million,0.1%
 Ghana,9902914,2616073,6138,https://public.flourish.studio/country-flags/svg/gh.svg,2.6 MG,9.9 million L,$6.1 million,0.1%
-Taiwan,957347,252904,835,https://public.flourish.studio/country-flags/svg/tw.svg,"252,904 gal","957,347 L","$835,308",<0.1%
-Costa Rica,934401,246843,940,https://public.flourish.studio/country-flags/svg/cr.svg,"246,843 gal","934,401 L","$939,853",<0.1%
-Dominican Republic,756941,199963,502,https://public.flourish.studio/country-flags/svg/do.svg,"199,963 gal","756,941 L","$501,937",<0.1%
-Israel,671289,177336,561,https://public.flourish.studio/country-flags/svg/il.svg,"177,336 gal","671,289 L","$560,769",<0.1%
+Costa Rica,1046044,276336,1054,https://public.flourish.studio/country-flags/svg/cr.svg,"276,336 gal",1.0 million L,$1.1 million,<0.1%
+Taiwan,1006999,266021,885,https://public.flourish.studio/country-flags/svg/tw.svg,"266,021 gal",1.0 million L,"$885,151",<0.1%
+Dominican Republic,808469,213575,568,https://public.flourish.studio/country-flags/svg/do.svg,"213,575 gal","808,469 L","$568,041",<0.1%
+Israel,726418,191899,635,https://public.flourish.studio/country-flags/svg/il.svg,"191,899 gal","726,418 L","$634,866",<0.1%
+Singapore,704596,186135,1014,https://public.flourish.studio/country-flags/svg/sg.svg,"186,135 gal","704,596 L",$1.0 million,<0.1%
 Sint Maarten,662900,175120,326,https://public.flourish.studio/country-flags/svg/sx.svg,"175,120 gal","662,900 L","$325,725",<0.1%
-Singapore,626780,165578,888,https://public.flourish.studio/country-flags/svg/sg.svg,"165,578 gal","626,780 L","$887,964",<0.1%
-China,263489,69606,199,https://public.flourish.studio/country-flags/svg/cn.svg,"69,606 gal","263,489 L","$199,472",<0.1%
-Chile,151602,40049,158,https://public.flourish.studio/country-flags/svg/cl.svg,"40,049 gal","151,602 L","$157,731",<0.1%
+China,283935,75008,223,https://public.flourish.studio/country-flags/svg/cn.svg,"75,008 gal","283,935 L","$222,984",<0.1%
+Chile,166527,43992,175,https://public.flourish.studio/country-flags/svg/cl.svg,"43,992 gal","166,527 L","$174,894",<0.1%
+Indonesia,152184,40203,198,https://public.flourish.studio/country-flags/svg/id.svg,"40,203 gal","152,184 L","$197,853",<0.1%
+Saudi Arabia,138470,36580,318,https://public.flourish.studio/country-flags/svg/sa.svg,"36,580 gal","138,470 L","$317,988",<0.1%
 Bahrain,128358,33909,66,https://public.flourish.studio/country-flags/svg/bh.svg,"33,909 gal","128,358 L","$66,363",<0.1%
-Saudi Arabia,126886,33520,290,https://public.flourish.studio/country-flags/svg/sa.svg,"33,520 gal","126,886 L","$289,529",<0.1%
-Indonesia,123463,32615,165,https://public.flourish.studio/country-flags/svg/id.svg,"32,615 gal","123,463 L","$164,824",<0.1%
+Australia,115979,30638,223,https://public.flourish.studio/country-flags/svg/au.svg,"30,638 gal","115,979 L","$222,981",<0.1%
+Malaysia,112537,29729,197,https://public.flourish.studio/country-flags/svg/my.svg,"29,729 gal","112,537 L","$196,837",<0.1%
+Haiti,110516,29195,163,https://public.flourish.studio/country-flags/svg/ht.svg,"29,195 gal","110,516 L","$162,835",<0.1%
 Cambodia,100000,26417,45,https://public.flourish.studio/country-flags/svg/kh.svg,"26,417 gal","100,000 L","$45,000",<0.1%
-Australia,91308,24121,195,https://public.flourish.studio/country-flags/svg/au.svg,"24,121 gal","91,308 L","$194,609",<0.1%
-Malaysia,89248,23577,150,https://public.flourish.studio/country-flags/svg/my.svg,"23,577 gal","89,248 L","$149,973",<0.1%
-Haiti,85990,22716,126,https://public.flourish.studio/country-flags/svg/ht.svg,"22,716 gal","85,990 L","$126,319",<0.1%
+Hong Kong,93333,24656,164,https://public.flourish.studio/country-flags/svg/hk.svg,"24,656 gal","93,333 L","$164,017",<0.1%
 Trinidad and Tobago,79898,21107,36,https://public.flourish.studio/country-flags/svg/tt.svg,"21,107 gal","79,898 L","$35,954",<0.1%
 Norway,79013,20873,36,https://public.flourish.studio/country-flags/svg/no.svg,"20,873 gal","79,013 L","$35,556",<0.1%
-Barbados,70369,18590,115,https://public.flourish.studio/country-flags/svg/bb.svg,"18,590 gal","70,369 L","$115,406",<0.1%
+Barbados,75679,19992,139,https://public.flourish.studio/country-flags/svg/bb.svg,"19,992 gal","75,679 L","$139,475",<0.1%
 Oman,68831,18183,98,https://public.flourish.studio/country-flags/svg/om.svg,"18,183 gal","68,831 L","$98,141",<0.1%
-Hong Kong,63554,16789,129,https://public.flourish.studio/country-flags/svg/hk.svg,"16,789 gal","63,554 L","$128,730",<0.1%
+Thailand,49021,12950,95,https://public.flourish.studio/country-flags/svg/th.svg,"12,950 gal","49,021 L","$94,845",<0.1%
 United Arab Emirates,48500,12812,48,https://public.flourish.studio/country-flags/svg/ae.svg,"12,812 gal","48,500 L","$48,500",<0.1%
-Thailand,45721,12078,87,https://public.flourish.studio/country-flags/svg/th.svg,"12,078 gal","45,721 L","$87,419",<0.1%
 Qatar,43245,11424,91,https://public.flourish.studio/country-flags/svg/qa.svg,"11,424 gal","43,245 L","$91,407",<0.1%
 Curacao,39668,10479,32,https://public.flourish.studio/country-flags/svg/cw.svg,"10,479 gal","39,668 L","$31,907",<0.1%
 Anguilla,33290,8794,36,https://public.flourish.studio/country-flags/svg/ai.svg,"8,794 gal","33,290 L","$35,684",<0.1%
+Bahamas,32373,8552,51,https://public.flourish.studio/country-flags/svg/bs.svg,"8,552 gal","32,373 L","$50,515",<0.1%
 Argentina,23766,6278,32,https://public.flourish.studio/country-flags/svg/ar.svg,"6,278 gal","23,766 L","$31,750",<0.1%
+Kuwait,22831,6031,30,https://public.flourish.studio/country-flags/svg/kw.svg,"6,031 gal","22,831 L","$30,424",<0.1%
+Venezuela,22425,5924,56,https://public.flourish.studio/country-flags/svg/ve.svg,"5,924 gal","22,425 L","$55,839",<0.1%
 French Polynesia,22214,5868,18,https://public.flourish.studio/country-flags/svg/pf.svg,"5,868 gal","22,214 L","$18,387",<0.1%
-Venezuela,18609,4916,48,https://public.flourish.studio/country-flags/svg/ve.svg,"4,916 gal","18,609 L","$47,835",<0.1%
-Bahamas,17135,4527,29,https://public.flourish.studio/country-flags/svg/bs.svg,"4,527 gal","17,135 L","$28,859",<0.1%
-Kuwait,16699,4411,17,https://public.flourish.studio/country-flags/svg/kw.svg,"4,411 gal","16,699 L","$16,699",<0.1%
-Aruba,14483,3826,33,https://public.flourish.studio/country-flags/svg/aw.svg,"3,826 gal","14,483 L","$32,512",<0.1%
+Aruba,17483,4619,39,https://public.flourish.studio/country-flags/svg/aw.svg,"4,619 gal","17,483 L","$39,112",<0.1%
 Honduras,9991,2639,21,https://public.flourish.studio/country-flags/svg/hn.svg,"2,639 gal","9,991 L","$20,505",<0.1%
 El Salvador,9467,2501,12,https://public.flourish.studio/country-flags/svg/sv.svg,"2,501 gal","9,467 L","$12,297",<0.1%
 Ethiopia,9444,2495,4,https://public.flourish.studio/country-flags/svg/et.svg,"2,495 gal","9,444 L","$4,250",<0.1%
@@ -67,6 +67,10 @@ Paraguay,3101,819,3,https://public.flourish.studio/country-flags/svg/py.svg,819 
 Iceland,3065,810,5,https://public.flourish.studio/country-flags/svg/is.svg,810 gal,"3,065 L","$5,009",<0.1%
 French Guiana,2856,754,3,https://public.flourish.studio/country-flags/svg/gf.svg,754 gal,"2,856 L","$2,856",<0.1%
 Maldives,2835,749,3,https://public.flourish.studio/country-flags/svg/mv.svg,749 gal,"2,835 L","$2,835",<0.1%
+Cayman Islands,2359,623,7,https://public.flourish.studio/country-flags/svg/ky.svg,623 gal,"2,359 L","$6,896",<0.1%
+Suriname,2273,600,3,https://public.flourish.studio/country-flags/svg/sr.svg,600 gal,"2,273 L","$2,614",<0.1%
 Bermuda,1990,526,14,https://public.flourish.studio/country-flags/svg/bm.svg,526 gal,"1,990 L","$13,980",<0.1%
 Nicaragua,1792,473,11,https://public.flourish.studio/country-flags/svg/ni.svg,473 gal,"1,792 L","$10,689",<0.1%
+New Zealand,1711,452,4,https://public.flourish.studio/country-flags/svg/nz.svg,452 gal,"1,711 L","$3,988",<0.1%
+Belize,800,211,3,https://public.flourish.studio/country-flags/svg/bz.svg,211 gal,800 L,"$2,852",<0.1%
 Montserrat,714,189,3,https://public.flourish.studio/country-flags/svg/ms.svg,189 gal,714 L,"$3,327",<0.1%
